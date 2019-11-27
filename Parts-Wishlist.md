@@ -17,7 +17,7 @@
 - MOS-GTA Tracking Antenna
 
 
-## For Kerbalism
+## For Kerbalism (main mod)
 
 ### Science
 - COS-B3N3T Quadropole Mass Spectrometer
