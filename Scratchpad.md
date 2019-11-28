@@ -6,6 +6,12 @@ https://space.skyrocket.de/doc_sdat/satcom-1.htm
 
 # prices
 
+## LEO
+
+ an Iridium sat was about 15 million USD apiece
+
+## geostationary
+
 contracted with Thales Alenia Space of France and Italy to build Apstar 7B in a deal valued at 112.3 million euros
 
 a geostationary satellite: 128 millions for the payload, and about 50 millions to launch
