@@ -23,3 +23,9 @@ Unweighted global average annual lease price for a C-band transponder is $1.96 m
 
 https://books.google.ch/books?id=Fx29ia9641cC&pg=PA106&lpg=PA106&dq=price+ku+transponder&source=bl&ots=8FyX81TYo-&sig=ACfU3U3L0LIquaiAe0yqjC2EzTVGsuO1Xg&hl=fr&sa=X&ved=2ahUKEwjcnsOK0YzmAhUU5aYKHWqABtkQ6AEwA3oECAoQAQ#v=onepage&q=price%20ku%20transponder&f=false
 
+# TODO
+
+## Contract Configurator Parameters
+
+- AboveWaypoint: Test if vessel is within a given elevation/distance band from a waypoint (maybe azimuth?)
+- TransmissionSpeed: Test if communication to vessel is at least X kbps 
