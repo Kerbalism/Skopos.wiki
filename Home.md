@@ -9,4 +9,4 @@ Magnetic fields and radiation belts need to be researched before they will becom
 
 ## UHF broadcasting infrastructure
 
-Have at least one satellite with a running UHF transponder directly above a given locatoin at all times, without interruption, for an extended period of time. Sure, you think, you've done geostationary orbits before, right? True, there are contracts that can be done that way. But what if the location is closer to the north pole than it is to the equator? It's up to you to find a solution!
+Have at least one satellite with a running UHF transponder directly above a given location at all times, without interruption, for an extended period of time. Sure, you think, you've done geostationary orbits before, right? True, there are contracts that can be done that way. But what if the location is closer to the north pole than it is to the equator? It's up to you to find a solution!
