@@ -1,6 +1,9 @@
 # KerbalismContracts
 
-A contract extension for Kerbalism
+**A contract extension for Kerbalism**
+
+The overall goal is to leave mission design (orbit choice, constellation design) to you, instead of forcing a particular solution (such as a specific orbit specified by the contract).
+
 
 ## Discover Radiation fields
 
