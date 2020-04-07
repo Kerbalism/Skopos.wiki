@@ -1,8 +1,5 @@
 [Real life missions](https://github.com/Kerbalism/Kerbalism/wiki/Dev-~-Satellite-Contracts)
 
-## Radiation fields
-
-Magnetic fields and radiation belts need to be researched before they will become visible. There is a mission for each body that has you send a probe with a radiation sensor to go looking for things like radiation belts and magnetospheres. Some bodies don't have them, others do - it is your job to find out if there are any, and where they are. You won't see those fields in the map view unless you researched them. Fields are discovered independently, so you might see an inner belt but not know about the outer belt until later.
 
 ## Solar observation
 
@@ -16,6 +13,3 @@ Build a satellite network to provide orbital images on very short notice. That n
 
 Observe various biomes of your home planet with instruments that require very specific observation parameters: day, dusk, night, the sun must be at a specific angle over the surface to avoid glints, the altitude must be just right. Observing the sea needs different parameters than measuring the extent of forests or the temperature of the ice caps. Things you normally wouldn't care about in a normal KSP game.
 
-## Communication Service
-
-Provide constant radio coverage over a given area of your home planet. This will either be possible with geostationary orbits, or might require several satellites in molniya orbits for areas with higher longitudes. 
