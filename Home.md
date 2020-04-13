@@ -17,3 +17,13 @@ Have at least one satellite with a running UHF transponder directly above a give
 
 Everybody knows GPS. But do you know its predecessor, and how it worked? Create your own networks of navigation
 satellites that satisfy the unique demands of the technology they're built on!
+
+
+# Observe the Earth
+
+Build a satellite network with earth observing sensors for a wide range of applications: weather satellites, long term topology observations for agriculture, wildfire detection and tracking and many more!
+
+
+# Observe the Sun
+
+Launch new scientific missions to observe the sun. Find new orbits that allow uninterrupted solar observations for years, and for better predictions of solar activity, look at the solar surface from all directions.
