@@ -119,7 +119,6 @@ The following sub requirements exist:
 
 * [[AboveWaypoint]]
 * [[Altitude]]
-* [[CommLink]]
 * [[EquipmentRunning]]
 * [[ExperimentRunning]]
 * [[ObserveBody]]
