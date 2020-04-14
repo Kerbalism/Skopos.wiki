@@ -31,4 +31,4 @@ Parameters are the conditions of a contract that must be met in order to complet
 
 # The KerbalismContract Parameter
 
-The `KerbalismContract` parameter is a bit different from the others, it needs some extra configuration and a bit of knowledge about the internal system. It also is at the core of most of the contracts, which is why it has it's own [KerbalismContract][documentation page].
+The `KerbalismContract` parameter is a bit different from the others, it needs some extra configuration and a bit of knowledge about the internal system. It also is at the core of most of the contracts, which is why it has it's own [[KerbalismContract]](documentation page).
