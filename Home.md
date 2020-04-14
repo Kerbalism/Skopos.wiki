@@ -1,31 +1,34 @@
-# Kerbalism Contracts
+# Kerbalism Contracts Documentation
 
-# What is it
+This documentation is intended for people who want to create their own missions that build on top of Kerbalism Contracts. A good understanding of the [Contract Configurator](https://github.com/jrossignol/ContractConfigurator/wiki) configuration is required.
 
-The overall goal is to leave mission design (orbit choice, constellation design) to you, instead of forcing a particular solution (such as a specific orbit specified by the contract).
+Kerbalism Contracts extends Contract Configurator by a choice of new contract parameters, requirements and behaviours.
 
+# Kerbalim Contracts specific extensions
 
-# Discover Radiation fields
+These are new extensions to ContractConfigurator added by KerbalismContracts.
 
-Magnetic fields and radiation belts need to be researched before they will become visible. Radiation fields are discovered independently, so you might see an inner belt but not know about the outer belt until later. There are missions that have you send probes to run radiation scans from within the fields before they become visible in map view. Some bodies have very oddly shaped fields in unexpected locations - so good luck with that!
+## Behaviours
 
+In CC, a `Behaviour` is an action that can be performed when a contract is offered or completed
 
-# TV Satellites
+* [[ShowRadiationField]]
 
-Have at least one satellite with a running UHF transponder directly above a given location at all times, without interruption, for an extended period of time. Sure, you think, you've done geostationary orbits before, right? Yes, there are contracts that can be done that way. But what if the location is not near the equator? Find a solution!
+## Requirements
 
+In CC, a `Requirement` is a condition that must be met before a contract can be offered.
 
-# Navigation Systems
-
-Everybody knows GPS. But do you know its predecessor, and how it worked? Create your own networks of navigation
-satellites that satisfy the unique demands of the technology they're built on!
-
-
-# Observe the Earth
-
-Build a satellite network with earth observing sensors for a wide range of applications: weather satellites, long term topology observations for agriculture, wildfire detection and tracking and many more!
+* [[HasRadiationField]]
 
 
-# Observe the Sun
+## Parameters
 
-Launch new scientific missions to observe the sun. Find new orbits that allow uninterrupted solar observations for years, and for better predictions of solar activity, look at the solar surface from all directions.
+Parameters are the conditions of a contract that must be met in order to complete it.
+
+* [[RadiationField]]
+* [[VesselRadiationField]]
+* [[VesselExperimentRunning]]
+
+# The KerbalismContract Parameter
+
+The `KerbalismContract` parameter is a bit different from the others, it needs some extra configuration and a bit of knowledge about the internal system. It also is at the core of most of the contracts, which is why it has it's own [KerbalismContract][documentation page].
