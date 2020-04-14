@@ -1,3 +1,5 @@
+# KerbalismContract Parameter
+
 `KerbalismContract` is designed to **track multiple vessels at once**, and test them all for a variable list of **sub parameters**. The sub parameters must be configured in a separate configuration node. 
 
 During time warp, a `KerbalismContract` parameter will do in-between evaluations of vessels and bodies. It is therefore probably best practice to **avoid mixing it with any other vessel parameter** in any contract to avoid inconsistencies with contract configurators built-in evaluation of vessel parameters.
@@ -62,5 +64,47 @@ PARAMETER
   // Optional, minimum amount of vessels that need to meet all mission parameters.
   // Default value is 1.
   minVessels = 1
+}
+```
+
+# KerbalismContractRequirement
+
+```
+KerbalismContractRequirement
+{
+  // This is the ID referenced from the KerbalismContract parameter
+  name = TVServiceFixedAntenna
+
+  // Optional, title to display (in case the parameter doesn't have it's own title)
+  title = Provide TV satellite service
+
+  // DANGER, WILL ROBINSON
+  // This is the maximum allowed time step in seconds for this requirement.
+  // When time warping very fast, KerbalismContracts will evaluate substeps that are
+  // no longer apart than max_steps seconds. In practice this means that, during
+  // fast time warps that can easily go up to several days of simulator time in RO,
+  // this value will cause hundreds, possibly thousands of substeps to be calculated
+  // every frame.
+  // DO NOT USE. IF YOU DO, USE WITH EXTREME CAUTION, AND SET THIS VALUE AS HIGH AS
+  // POSSIBlE, DEPENDING ON THE NATURE OF YOUR MISSION.
+  max_step = 30
+
+  // Sub requirement, any number of sub requirements is possible
+  Requirement
+  {
+    // The type of the sub requirement. There are many types (see below).
+    name = EquipmentRunning
+
+    // sub requirement specific configuration (see below)
+    equipmentId = uhfTransponder
+    description = Have a running UHF TV Transponder
+    shortDescription = UHF TV
+  }
+
+  Requirement
+  {
+    name = AboveWaypoint
+    minElevation = 80.0
+  }
 }
 ```
