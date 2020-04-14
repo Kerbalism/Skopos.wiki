@@ -78,33 +78,49 @@ KerbalismContractRequirement
   // Optional, title to display (in case the parameter doesn't have it's own title)
   title = Provide TV satellite service
 
+  // ------------------------------------------------------------------------------
   // DANGER, WILL ROBINSON
+  // ------------------------------------------------------------------------------
   // This is the maximum allowed time step in seconds for this requirement.
   // When time warping very fast, KerbalismContracts will evaluate substeps that are
   // no longer apart than max_steps seconds. In practice this means that, during
   // fast time warps that can easily go up to several days of simulator time in RO,
   // this value will cause hundreds, possibly thousands of substeps to be calculated
   // every frame.
+  // ------------------------------------------------------------------------------
   // DO NOT USE. IF YOU DO, USE WITH EXTREME CAUTION, AND SET THIS VALUE AS HIGH AS
-  // POSSIBlE, DEPENDING ON THE NATURE OF YOUR MISSION.
-  max_step = 30
+  // POSSIBlE, DEPENDING ON THE NATURE OF YOUR MISSION. YOU HAVE BEEN WARNED.
+  // ------------------------------------------------------------------------------
+  max_step = 3600
 
   // Sub requirement, any number of sub requirements is possible
   Requirement
   {
     // The type of the sub requirement. There are many types (see below).
-    name = EquipmentRunning
-
-    // sub requirement specific configuration (see below)
-    equipmentId = uhfTransponder
-    description = Have a running UHF TV Transponder
-    shortDescription = UHF TV
+    name = SubRequirementType
+    ...
   }
 
   Requirement
   {
-    name = AboveWaypoint
-    minElevation = 80.0
+    name = OtherSubRequirementType
+    ...
   }
 }
 ```
+
+## Sub Requirements
+
+Sub requirements are mission parameters that need to be fulfilled. Only if one (or more) vessels meet all sub requirements, the `KerbalismContract` parameter is fulfilled and the mission timer will run in your favour.
+
+It is possible to extend the list of sub requirements from 3rd party plugins (all they need to do is to implement a class deriving from `SubRequirement`).
+
+The following sub requirements exist:
+
+* [[AboveWaypoint]]
+* [[Altitude]]
+* [[CommLink]]
+* [[EquipmentRunning]]
+* [[ExperimentRunning]]
+* [[ObserveBody]]
+* [[SolarElevation]]
