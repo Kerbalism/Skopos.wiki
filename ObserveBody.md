@@ -17,12 +17,12 @@ Requirement
   // the KerbalismContract parameter.
   minSurface = 85
 
-  // Min. angular velocity in degrees per minute
+  // Optional, min. angular velocity in degrees per minute
   // (angular velocity = rate of elevation change, or how fast a tracking
   // dish on the surface needs to turn to track the satellite)
   minAngularVelocity = 1
 
-  // Max. angular velocity in degrees per minute
+  // Optional, max. angular velocity in degrees per minute
   maxAngularVelocity = 14
 }
 ```
