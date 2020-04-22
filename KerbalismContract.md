@@ -75,6 +75,8 @@ PARAMETER
 }
 ```
 
+Note that `requireElectricity` and `requireCommunication` will be evaluated only once per update, with no substep evaluation.
+
 # KerbalismContractRequirement
 
 ```
