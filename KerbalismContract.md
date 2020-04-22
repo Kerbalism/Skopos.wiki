@@ -66,8 +66,12 @@ PARAMETER
   minVessels = 1
 
   // Optional, allow vessels without Electricity to be considered in the contract
+  // Default value is true
+  requireElectricity = true
+
+  // Optional, allow vessels without comm link to KSC to be considered in the contract
   // Default value is false
-  allowUnpowered = false
+  requireCommunication = false
 }
 ```
 
