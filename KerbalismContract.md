@@ -64,6 +64,10 @@ PARAMETER
   // Optional, minimum amount of vessels that need to meet all mission parameters.
   // Default value is 1.
   minVessels = 1
+
+  // Optional, allow vessels without Electricity to be considered in the contract
+  // Default value is false
+  allowUnpowered = false
 }
 ```
 
