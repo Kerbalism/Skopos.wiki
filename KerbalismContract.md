@@ -17,7 +17,7 @@ PARAMETER
   title = This will be difficult
 
   // Required, name of the associated KerbalismContractRequirement configuration node
-  id = TVServiceFixedAntenna
+  requirementId = TVServiceFixedAntenna
 
   // Required, the duration of this contract.
   duration = 1y
