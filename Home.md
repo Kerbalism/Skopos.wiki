@@ -10,13 +10,13 @@ These are new extensions to ContractConfigurator added by KerbalismContracts.
 
 ## Behaviours
 
-In CC, a `Behaviour` is an action that can be performed when a contract is offered or completed
+A `Behaviour` is an action that can be performed when a contract is offered or completed
 
 * [[ShowRadiationField]]
 
 ## Requirements
 
-In CC, a `Requirement` is a condition that must be met before a contract can be offered.
+A `Requirement` is a condition that must be met before a contract can be offered.
 
 * [[HasRadiationField]]
 
