@@ -4,7 +4,7 @@ This documentation is intended for people who want to create their own missions 
 
 Kerbalism Contracts extends Contract Configurator by a choice of new contract parameters, requirements and behaviours.
 
-# Kerbalim Contracts specific extensions
+# Extensions to Contract Configurator
 
 These are new extensions to ContractConfigurator added by KerbalismContracts.
 
