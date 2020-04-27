@@ -13,8 +13,12 @@ MODULE
   // UI display name, for the right-click menu on the part
   title = TRANSIT transmitter 
 
-  // The amount of electricity consumed while this is working. Should not be 0.
+  // The amount of EC/s consumed while this is working. Should not be 0.
   RequiredEC = 0.001
+
+  // Optional, the amount of data in MB/s that can be transmitted over the
+  // established data connection to KSC
+  RequiredBandwidth = 0.002 // in MB/s
 
   // Optional, name of the animation on the part to play on the part when this
   // is turned on or off
