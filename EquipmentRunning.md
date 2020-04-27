@@ -1,4 +1,4 @@
-Test if a piece of KerbalismContract equipment is running on the vesel. Usually these are part modules on dedicated parts.
+Test if a piece of KerbalismContract equipment is running on the vesel. Equipment is a [[ModuleKsmContractEquipment]] part module on any part of the vessel.
 
 ```
 Requirement
