@@ -24,5 +24,8 @@ Requirement
 
   // Optional, max. angular velocity in degrees per minute
   maxAngularVelocity = 14
+
+  // Optional, min. elevation above horizon
+  minElevation = 15
 }
 ```
