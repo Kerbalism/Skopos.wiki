@@ -4,6 +4,8 @@ This document is a design proposal. KerbalismContracts was created by SirMortime
 
 The overall goal is to leave mission design (orbit choice, constellation design) to the player, instead of forcing a particular solution (such as a specific orbit specified by the contract).
 
+To the extent possible, the idea is for the constraints to be true mission requirements (e.g., a required imaging resolution), rather than proxies for physical constraints arising from them (e.g., a maximum observation distance). Properties of instruments, combined with mission requirements, naturally lead to similar constraints (observing from further away requires a larger telescope, which, being further away, is generally is impractical), while remaining flexible and allowing for creative solutions (if you have a base on another planet, installing a large telescope there may be feasible).
+
 # Orbits and missions
 
 In this section, we propose some contracts mirroring real-life mission objectives, highlighting relevant mission constraints and providing examples of the ways in which the objectives have been met in various missions.
