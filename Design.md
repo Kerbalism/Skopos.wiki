@@ -249,7 +249,7 @@ The structure of this section does *not* mirror that of the preceding one. This 
 
 TODO(egg): flesh this out.
 
-The primary relevant characteristic here is aperture (bigger means bulkier and heavier part). This determines the diffraction limit, and thus the greatest achievable resolution.
+The primary relevant characteristic here is aperture (bigger means bulkier and heavier part). This determines the diffraction limit, and thus the greatest achievable resolution. This also determines how much light gets into the telescope (which sets constraints in both directions: pointing a narrow telescope at a distant planet or the deep sky will yield nothing of interest, pointing a wide telescope at the Sun will fry it).
 
 Quoth the raptor:
 > <@𒀯 𒄷 𒄈𒀭𒁇> example telescope sizes: 0.1 m (probe), 0.3 m (large probe, small telescope), 0.9 m (Spitzerish), 2.7 m (better HST), 5.4 m (smol JWST) 
