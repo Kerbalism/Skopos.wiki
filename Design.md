@@ -6,18 +6,30 @@ The overall goal is to leave mission design (orbit choice, constellation design)
 
 To the extent possible, the idea is for the constraints to be true mission requirements (e.g., a required imaging resolution), rather than proxies for physical constraints arising from them (e.g., a maximum observation distance). Properties of instruments, combined with mission requirements, naturally lead to similar constraints (observing from further away requires a larger telescope, which, being further away, is generally impractical), while remaining flexible and allowing for creative solutions (if you have a base on another planet, installing a large telescope there may be feasible).
 
+# Overview
+
+In the [*Orbits and missions*](#orbits-and-missions) section, we survey real-life missions, focusing on the varied mission profiles that can fulfill their objectives.
+
+We then focus on spacecraft, and specifically on instrumentation, in the [*Instruments*](#instruments) section.
+The goal here is threefold:
+- to allow for reuse of spacecraft designs (or even actual spacecraft) across very different missions: where the *Orbits and missions* section was about the various orbits that can be used for a mission, this one is about the various missions that a spacecraft can perform;
+- to reduce part spam, since a plethora of mission-specific parts clutters parts lists and tech trees without bringing much;
+- to define the constraints on mission design that arise from a combination mission requirements and instrument characteristics.
+
 # Orbits and missions
 
 In this section, we propose some contracts mirroring real-life mission objectives, highlighting relevant mission constraints and providing examples of the ways in which the objectives have been met in various missions.
 
+This section is heavily inspired by Capderou’s 2012 book [*Satellites : de Kepler au GPS*](https://twitter.com/eggleroy/status/1123556005042970624); the title of the section is drawn from Capderou’s [earlier book](https://insu.cnrs.fr/fr/satellites-orbites-et-missions)).
+
 Where a particular approach requires 𝑛-body or extended-body gravitation, we make a note of this; however, there are always alternative approaches, so that none of these contracts are Principia-specific.
 
 We group the missions in three main categories:
-- space observatories;
-- Earth observation;
-- infrastructure.
+- [space observatories](#space-observatories);
+- [Earth observation](#earth-observation);
+- [infrastructure](#infrastructure).
 
-A fourth section contains miscellaneous missions that did not really fit into that classification.
+A [fourth section](#miscellaneous) contains miscellaneous missions that did not really fit into that classification.
 
 ## Space observatories
 
@@ -228,3 +240,22 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 ### Gravitational wave observatories (?)
 
 ### Satellite geodesy (?)
+
+# Instruments
+
+The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are not fundamentally different, aside from being pointed in different directions.
+
+## Imaging
+
+TODO(egg): flesh this out.
+
+The primary relevant characteristic here is aperture (bigger means bulkier and heavier part). This determines the diffraction limit, and thus the greatest achievable resolution.
+
+Quoth the raptor:
+> <@𒀯 𒄷 𒄈𒀭𒁇> example telescope sizes: 0.1 m (probe), 0.3 m (large probe, small telescope), 0.9 m (Spitzerish), 2.7 m (better HST), 5.4 m (smol JWST) 
+
+For comparison, apertures of the downward-pointing persuasion: VIIRS, 19.1 cm; HiRISE, 50 cm; [SEVIRI, 50 cm](https://www.eumetsat.int/website/wcm/idc/groups/ops/documents/document/mday/mde1/~edisp/pdf_ten_msg_seviri_instrument.pdf).
+
+Other characteristics that constrain mission design/applicability to a mission are field of view and wavelengths.
+
+Note that some Earth observation instruments achieve a very wide (and asymmetric) effective field of view by scanning. Aside from contributing to weight, we should probably just treat that as being an imaging system with a very wide field of view, and not worry about the specifics of scanning.
