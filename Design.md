@@ -243,7 +243,7 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 
 # Instruments
 
-The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are not fundamentally different, aside from being pointed in different directions.
+The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions.
 
 ## Imagers
 
