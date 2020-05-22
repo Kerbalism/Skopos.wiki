@@ -245,7 +245,7 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 
 The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are not fundamentally different, aside from being pointed in different directions.
 
-## Imaging
+## Imagers
 
 TODO(egg): flesh this out.
 
@@ -258,4 +258,15 @@ For comparison, apertures of the downward-pointing persuasion: VIIRS, 19.1 cm; H
 
 Other characteristics that constrain mission design/applicability to a mission are field of view and wavelengths.
 
-Note that some Earth observation instruments achieve a very wide (and asymmetric) effective field of view by scanning. Aside from contributing to weight, we should probably just treat that as being an imaging system with a very wide field of view, and not worry about the specifics of scanning.
+Note that some Earth observation instruments achieve a very wide (and asymmetric) effective field of view by scanning. Aside from scanning contributing to weight, we should probably just treat that as being an imaging system with a very wide field of view, and not worry about the specifics of scanning.
+
+## Radars
+
+### Radar altimeters
+
+### Synthetic aperture radars
+
+## Transponders
+
+## Clocks
+
