@@ -256,6 +256,11 @@ Quoth the raptor:
 
 For comparison, apertures of the downward-pointing persuasion: VIIRS, 19.1 cm; HiRISE, 50 cm; [SEVIRI, 50 cm](https://www.eumetsat.int/website/wcm/idc/groups/ops/documents/document/mday/mde1/~edisp/pdf_ten_msg_seviri_instrument.pdf).
 
+Apertures for solar observation instruments [on STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo):
+- Coronagraph imagers: COR1, 36 mm; COR2, 30.5 mm;
+- Heliospheric imagers: HI-1, 16 mm; HI-2, 21 mm;
+- EUVI: 98 mm.
+
 Other characteristics that constrain mission design/applicability to a mission are field of view and wavelengths.
 
 Note that some Earth observation instruments achieve a very wide (and asymmetric) effective field of view by scanning. Aside from scanning contributing to weight, we should probably just treat that as being an imaging system with a very wide field of view, and not worry about the specifics of scanning.
