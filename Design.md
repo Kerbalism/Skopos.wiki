@@ -228,15 +228,3 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 ### Gravitational wave observatories (?)
 
 ### Satellite geodesy (?)
-
-# Implementation
-
-## Instantaneous computation of constraints
-
-## Interpolating
-
-## Data model and miscellaneous programmatic considerations
-
-TODO(egg): this section should list the features that are needed in the relevant mods in order to make it possible to express the contracts from the preceding section.
-
-TODO(egg): The proper orientation of radiation belts in the presence of Principia (tldr: base it off of the scaledBody).
