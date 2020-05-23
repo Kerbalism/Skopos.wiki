@@ -286,7 +286,7 @@ In particular, when observing a planetary surface from a distance ℎ ([ℎ] = m
 
 TODO(egg): FoV and resolution: we should probably not model sensor characteristics, but for the sake of sanity in computing thresholds we should probably use some fixed reference sensor.
 
-#### Survey of 
+#### Survey of imagers
 
 TODO(egg): flesh this out.
 
