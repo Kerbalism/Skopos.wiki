@@ -247,6 +247,47 @@ The structure of this section does *not* mirror that of the preceding one. This 
 
 ## Imagers
 
+Imaging tasks require, among other things:
+- that enough light from the target make it to the sensor;
+- that the image have sufficient resolution;
+- that the target lie within the field of view (for extended targets, i.e., planetary surfaces or sky surveys, this requirement becomes one of coverage of the target).
+
+The primary characteristics that are relevant to those requirements are aperture and field of view.
+Greater aperture grants more light, and a greater maximal resolution; however, a larger aperture directly leads to a bulkier and heavier part.
+
+A narrower field of view allows for higher resolution (within the diffraction limit), but leads to lower coverage of extended targets.
+
+#### Formulæ
+
+TODO(egg): maybe we should use spectral quantities, and give formulæ integrated over a band.
+
+Let 𝑑 be the aperture of the instrument ([𝑑] = m).
+
+If the irradiance from the target is 𝐼 ([𝐼] = W/m<sup>2</sup>), the radiant flux from the target to the instrument is
+> 𝛷 = 𝐼 π𝑑<sup>2</sup>/4 ([𝛷] = W).
+
+In particular, for a target with an apparent bolometric magnitude 𝑚<sub>Bol</sub>:
+> 𝛷 =  10<sup>-𝑚<sub>Bol</sub>/2.5</sup> 𝑓<sub>0</sub> π𝑑<sup>2</sup>/4.
+
+where
+> 𝑓<sub>0</sub> = 2,518 021 002 … × 10<sup>-8</sup> W/m<sup>2</sup>
+
+is the zero point of apparent bolometric magnitudes (see [Résolution B2 *Sur la recommandation du "point zéro" des échelles de magnitude bolométrique absolue et apparente* adopted at the XXIXth General Assembly of the IAU in 2015](https://www.iau.org/static/resolutions/IAU2015_French.pdf)).
+
+
+TODO(egg): What energy needs to be transferred to the sensor for the target to be observed? At what powers do we get into « fry the sensor » range ?
+
+If the observation wavelength is 𝜆 ([𝜆] = m), the diffraction limit (highest possible angular resolution) is
+> 𝜃 = arc sin 1.22 𝜆 / 𝑑 ([𝜃] = rad).
+
+Note that, outside of radio which is treated separately, 𝜆 ≪ 𝑑, so 𝜃 = 1.22 𝜆 / 𝑑 is usable for all practical purposes.
+In particular, when observing a planetary surface from a distance ℎ ([ℎ] = m), the best achievable spatial resolution is
+> 1.22 ℎ 𝜆 / 𝑑.
+
+TODO(egg): FoV and resolution: we should probably not model sensor characteristics, but for the sake of sanity in computing thresholds we should probably use some fixed reference sensor.
+
+#### Survey of 
+
 TODO(egg): flesh this out.
 
 The primary relevant characteristic here is aperture (bigger means bulkier and heavier part). This determines the diffraction limit, and thus the greatest achievable resolution. This also determines how much light gets into the telescope (which sets constraints in both directions: pointing a narrow telescope at a distant planet or the deep sky will yield nothing of interest, pointing a wide telescope at the Sun will fry it).
