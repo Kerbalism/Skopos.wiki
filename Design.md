@@ -308,6 +308,7 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 |---|---|---|---|
 | [MARCI / MRO](https://mars.nasa.gov/mro/mission/instruments/marci/) | < 1 mm | 180° | Visible, UV |
 | [CTX / MRO](https://mars.nasa.gov/mro/mission/instruments/ctx/) | 10.8 cm | 6° | Visible |
+| [TESS](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) | ~20.1 cm ([4 × 10.5 cm](https://heasarc.gsfc.nasa.gov/docs/tess/the-tess-space-telescope.html)) | 96° | NIR |
 | [LoRRI / NH](https://en.wikipedia.org/wiki/Long_Range_Reconnaissance_Imager) | 20.8 cm | 0°.29 | Visible |
 | [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
 | WISE | 40 cm | 47′ | MIR, NIR |
