@@ -245,7 +245,7 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 
 The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions.
 
-## Imagers
+## Optical imagers
 
 Imaging tasks require, among other things:
 - that enough light from the target make it to the sensor;
@@ -349,11 +349,15 @@ Other characteristics that constrain mission design/applicability to a mission a
 
 Note that some Earth observation instruments achieve a very wide (and asymmetric) effective field of view by scanning. Aside from scanning contributing to weight, we should probably just treat that as being an imaging system with a very wide field of view, and not worry about the specifics of scanning.
 
+## X-ray telescopes
+
+## Radiometers
+
 ## Radars
 
-### Radar altimeters
-
 ### Synthetic aperture radars
+
+### Radar altimeters
 
 ## Transponders
 
