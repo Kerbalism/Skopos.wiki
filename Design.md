@@ -313,6 +313,8 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | [Mariner 6 & 7 WAC](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 10 mm | 11° x 14° | Visible (red/green/blue) |
 | [Mariner 9 VIS (WAC)](https://sci-hub.tw/https://doi.org/10.1364/AO.12.001775) | 13 mm | 13°.47 x 10°.45 | ~Visible |
 | [Mariner 10 (WAC)](https://sci-hub.tw/https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/JB080i017p02357) | 13 mm? (50 mm fl) | 11° x 14° | ~Visible |
+| [Voyager ISS (narrow angle camera)](https://sci-hub.tw/10.1117/12.957423) | 177 mm? | 0°.4 | ~Visible (some NUV) |
+| [Voyager ISS (wide angle camera)](https://sci-hub.tw/10.1117/12.7972560) | 57 mm? | 3°.2 | ~Visible (some NUV) |
 | [MARCI / MRO](https://mars.nasa.gov/mro/mission/instruments/marci/) | < 1 mm | 180° | Visible, UV |
 | [HI1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 16 mm | ~19° (12 to 84 solar radii) | Visible |
 | [HI2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 21 mm | ~60° (66 to 318 solar radii) | Visible |
