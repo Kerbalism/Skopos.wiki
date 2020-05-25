@@ -313,8 +313,6 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | [Mariner 6 & 7 WAC](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 10 mm | 11° x 14° | Visible (red/green/blue) |
 | [Mariner 9 VIS (WAC)](https://sci-hub.tw/https://doi.org/10.1364/AO.12.001775) | 13 mm | 13°.47 x 10°.45 | ~Visible |
 | [Mariner 10 (WAC)](https://sci-hub.tw/https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/JB080i017p02357) | 13 mm? (50 mm fl) | 11° x 14° | ~Visible |
-| [Voyager ISS (narrow angle camera)](https://sci-hub.tw/10.1117/12.957423) | 177 mm? | 0°.4 | ~Visible (some NUV) |
-| [Voyager ISS (wide angle camera)](https://sci-hub.tw/10.1117/12.7972560) | 57 mm? | 3°.2 | ~Visible (some NUV) |
 | [MARCI / MRO](https://mars.nasa.gov/mro/mission/instruments/marci/) | < 1 mm | 180° | Visible, UV |
 | [HI1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 16 mm | ~19° (12 to 84 solar radii) | Visible |
 | [HI2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 21 mm | ~60° (66 to 318 solar radii) | Visible |
@@ -322,10 +320,12 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | [Cor1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 36 mm | ~2°.1 (4 solar radii) - occultation | Visible |
 | [WISPR inner/ PSP](https://en.wikipedia.org/wiki/WISPR) | 42 mm | 40° | Visible |
 | [WISPR outer / PSP](https://en.wikipedia.org/wiki/WISPR) | 51 mm |  58° | Visible |
+| [Voyager ISS (narrow angle camera)](https://sci-hub.tw/10.1117/12.957423) | 177 mm? | 0°.4 | ~Visible (some NUV) |
 | [Mariner 4 Television Experiment](http://hdl.handle.net/2060/19680019996) | 60 mm | 1°.05 x 1°.05 | Visible (red/green) |
 | [EUVI / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 98 mm | ~0°.9 (1.7 solar radii) | UV |
 | [TESS](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) individual camera | [10.5 cm](https://heasarc.gsfc.nasa.gov/docs/tess/the-tess-space-telescope.html) | 24° | NIR |
 | [CTX / MRO](https://mars.nasa.gov/mro/mission/instruments/ctx/) | 10.8 cm | 6° | Visible |
+| [Voyager ISS (wide angle camera)](https://sci-hub.tw/10.1117/12.7972560) | 57 mm? | 3°.2 | ~Visible (some NUV) |
 | [Mariner 10 (NAC)](https://sci-hub.tw/https://doi.org/10.1117/12.953923) | 178 mm | 0°.36 x 0°.48 | ~Visible |
 | [Mariner 6 & 7 NAC](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 203.2 mm | 1°.1 x 1°.4 | Visible (green) |
 | [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
