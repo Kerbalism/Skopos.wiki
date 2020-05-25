@@ -314,6 +314,7 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 | WISE | 40 cm | 47′ | MIR, NIR |
 | [HiRISE / MRO](https://www.uahirise.org/specs/) | 50 cm | 1°.14 | NIR, Visible |
 | GALEX | 50 cm | 1°.2 | UV |
+| [SEVIRI / MSG](https://www.eumetsat.int/website/home/Satellites/CurrentSatellites/Meteosat/MeteosatDesign/index.html) | [50 cm](http://www.esa.int/esapub/bulletin/bullet111/chapter4_bul111.pdf) | 22° | MIR, NIR, Visible |
 | IRAS | 57 cm | [~5′](https://irsa.ipac.caltech.edu/IRASdocs/iras_mission.html) | MIR, FIR |
 | [ISO](https://en.wikipedia.org/wiki/Infrared_Space_Observatory) | 60 cm | 3′ per instrument | FIR, MIR, NIR |
 | [SST](https://en.wikipedia.org/wiki/Spitzer_Space_Telescope) | 85 cm | ~5′ ([IRAC](https://irsa.ipac.caltech.edu/data/SPITZER/docs/irac/highleveloverview/), [MIPS](https://irsa.ipac.caltech.edu/data/SPITZER/docs/mips/highleveloverview/)) | FIR, MIR, NIR |
@@ -321,8 +322,6 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 | [HST](https://en.wikipedia.org/wiki/Hubble_Space_Telescope) | 2.4 m | [160″ for WFC3 UVIS](https://spacetelescope.org/about/general/instruments/wfc3/) ([complicated](https://hubblesite.org/image/4522/spacecraft)) | NIR, Visible, UV |
 | [Herschel](https://en.wikipedia.org/wiki/Herschel_Space_Observatory) | 3.5 m | [~5′](https://www.herschel.caltech.edu/page/instruments) | FIR |
 | JWST | 6.5 m | [3′](https://www.cosmos.esa.int/web/jwst-nirspec/home-old) | MIR, NIR |
-
-What do we do about instruments that scan by spinning the spacecraft (SEVIRI, Gaia, etc.)?
 
 TODO(egg): flesh this out.
 
