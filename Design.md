@@ -313,8 +313,8 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | [HI2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 21 mm | ~60° (66 to 318 solar radii) | Visible |
 | [Cor2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 30.5 mm | ~8° (15 solar radii) - occultation | Visible |
 | [Cor1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 36 mm | ~2°.1 (4 solar radii) - occultation | Visible |
-| [WISPR inner/ PSP](https://en.wikipedia.org/wiki/WISPR) | 40° | 42 mm | Visible |
-| [WISPR outer / PSP](https://en.wikipedia.org/wiki/WISPR) | 58° | 51 mm | Visible |
+| [WISPR inner/ PSP](https://en.wikipedia.org/wiki/WISPR) | 42 mm | 40° | Visible |
+| [WISPR outer / PSP](https://en.wikipedia.org/wiki/WISPR) | 51 mm |  58° | Visible |
 | [EUVI / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 98 mm | ~0°.9 (1.7 solar radii) | UV |
 | [CTX / MRO](https://mars.nasa.gov/mro/mission/instruments/ctx/) | 10.8 cm | 6° | Visible |
 | [TESS](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) | ~20.1 cm ([4 × 10.5 cm](https://heasarc.gsfc.nasa.gov/docs/tess/the-tess-space-telescope.html)) | 96° | NIR |
