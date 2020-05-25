@@ -321,6 +321,7 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | [LoRRI / NH](https://en.wikipedia.org/wiki/Long_Range_Reconnaissance_Imager) | 20.8 cm | 0°.29 | Visible |
 | [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
 | [OM / XMM-Newton](https://en.wikipedia.org/wiki/XMM-Newton#Optical_Monitor) | 30 cm | 17′ | Visible, UV |
+| [EPIC / DSCOVR](https://en.wikipedia.org/wiki/Deep_Space_Climate_Observatory#EPIC) | 30.5 cm | 0°.61 | Visible |
 | WISE | 40 cm | 47′ | MIR, NIR |
 | [HiRISE / MRO](https://www.uahirise.org/specs/) | 50 cm | 1°.14 | NIR, Visible |
 | GALEX | 50 cm | 1°.2 | UV |
