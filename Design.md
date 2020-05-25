@@ -306,14 +306,12 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 
 For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_fov_labels.jpg, https://stereo.gsfc.nasa.gov/img/euvi_cor1_2_STEREO_fov_lab.jpg.
 
+
+<!-- Please keep this list sorted by increasing aperture -->
 | Telescope| Aperture | FoV | Bands |
 |---|---|---|---|
-| [Mariner 4 Television Experiment](http://hdl.handle.net/2060/19680019996) | 60 mm | 1°.05 x 1°.05 | Visible (red/green) |
 | [Mariner 6 and 7 wide-angle camera](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 10 mm | 11° x 14° | Visible (red/green/blue) |
-| [Mariner 6 and 7 narrow-angle camera ](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 203.2 mm | 1°.1 x 1°.4 | Visible (green) |
 | [Mariner 9 Visual Imaging System (wide-angle camera)](https://sci-hub.tw/https://doi.org/10.1364/AO.12.001775) | 13 mm | 13°.47 x 10°.45 | ~Visible |
-| [Mariner 9 Visual Imaging System (narrow-angle camera)](https://sci-hub.tw/https://doi.org/10.1364/AO.12.001775) | 213 mm | 1°.41 x 1°.09 | ~Visible (green) |
-| [Mariner 10 (narrow angle camera)](https://sci-hub.tw/https://doi.org/10.1117/12.953923) | 178 mm | 0°.36 x 0°.48 | ~Visible |
 | [Mariner 10 (wide angle camera)](https://sci-hub.tw/https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/JB080i017p02357) | 13 mm? (50 mm fl) | 11° x 14° | ~Visible |
 | [MARCI / MRO](https://mars.nasa.gov/mro/mission/instruments/marci/) | < 1 mm | 180° | Visible, UV |
 | [HI1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 16 mm | ~19° (12 to 84 solar radii) | Visible |
@@ -322,11 +320,15 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | [Cor1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 36 mm | ~2°.1 (4 solar radii) - occultation | Visible |
 | [WISPR inner/ PSP](https://en.wikipedia.org/wiki/WISPR) | 42 mm | 40° | Visible |
 | [WISPR outer / PSP](https://en.wikipedia.org/wiki/WISPR) | 51 mm |  58° | Visible |
+| [Mariner 4 Television Experiment](http://hdl.handle.net/2060/19680019996) | 60 mm | 1°.05 x 1°.05 | Visible (red/green) |
 | [EUVI / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 98 mm | ~0°.9 (1.7 solar radii) | UV |
+| [TESS](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) individual camera | 10.5 cm(https://heasarc.gsfc.nasa.gov/docs/tess/the-tess-space-telescope.html)) | 24° | NIR |
 | [CTX / MRO](https://mars.nasa.gov/mro/mission/instruments/ctx/) | 10.8 cm | 6° | Visible |
-| [TESS](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) | ~20.1 cm ([4 × 10.5 cm](https://heasarc.gsfc.nasa.gov/docs/tess/the-tess-space-telescope.html)) | 96° | NIR |
-| [LoRRI / NH](https://en.wikipedia.org/wiki/Long_Range_Reconnaissance_Imager) | 20.8 cm | 0°.29 | Visible |
+| [Mariner 10 (narrow angle camera)](https://sci-hub.tw/https://doi.org/10.1117/12.953923) | 178 mm | 0°.36 x 0°.48 | ~Visible |
+| [Mariner 6 and 7 narrow-angle camera ](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 203.2 mm | 1°.1 x 1°.4 | Visible (green) |
 | [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
+| [LoRRI / NH](https://en.wikipedia.org/wiki/Long_Range_Reconnaissance_Imager) | 20.8 cm | 0°.29 | Visible |
+| [Mariner 9 Visual Imaging System (narrow-angle camera)](https://sci-hub.tw/https://doi.org/10.1364/AO.12.001775) | 213 mm | 1°.41 x 1°.09 | ~Visible (green) |
 | [OM / XMM-Newton](https://en.wikipedia.org/wiki/XMM-Newton#Optical_Monitor) | 30 cm | 17′ | Visible, UV |
 | [EPIC / DSCOVR](https://en.wikipedia.org/wiki/Deep_Space_Climate_Observatory#EPIC) | 30.5 cm | 0°.61 | Visible |
 | WISE | 40 cm | 47′ | MIR, NIR |
