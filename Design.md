@@ -304,9 +304,16 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 
 #### Survey of imagers
 
+For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_fov_labels.jpg, https://stereo.gsfc.nasa.gov/img/euvi_cor1_2_STEREO_fov_lab.jpg.
+
 | Telescope| Aperture | FoV | Bands |
 |---|---|---|---|
 | [MARCI / MRO](https://mars.nasa.gov/mro/mission/instruments/marci/) | < 1 mm | 180° | Visible, UV |
+| [HI1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 16 mm | ~19° (12 to 84 solar radii) | Visible |
+| [HI2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 21 mm | ~60° (66 to 318 solar radii) | Visible |
+| [Cor2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 30.5 mm | ~8° (15 solar radii) - occultation | Visible |
+| [Cor1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 36 mm | ~2°.1 (4 solar radii) - occultation | Visible |
+| [EUVI / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 98 mm | ~0°.9 (1.7 solar radii) | UV |
 | [CTX / MRO](https://mars.nasa.gov/mro/mission/instruments/ctx/) | 10.8 cm | 6° | Visible |
 | [TESS](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) | ~20.1 cm ([4 × 10.5 cm](https://heasarc.gsfc.nasa.gov/docs/tess/the-tess-space-telescope.html)) | 96° | NIR |
 | [LoRRI / NH](https://en.wikipedia.org/wiki/Long_Range_Reconnaissance_Imager) | 20.8 cm | 0°.29 | Visible |
