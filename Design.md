@@ -245,7 +245,7 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 
 The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions.
 
-## Imagers (and photometers and spectrometers)
+## Imagers
 
 Imaging tasks require, among other things:
 - that enough light from the target make it to the sensor;
@@ -311,6 +311,7 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 | [TESS](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) | ~20.1 cm ([4 × 10.5 cm](https://heasarc.gsfc.nasa.gov/docs/tess/the-tess-space-telescope.html)) | 96° | NIR |
 | [LoRRI / NH](https://en.wikipedia.org/wiki/Long_Range_Reconnaissance_Imager) | 20.8 cm | 0°.29 | Visible |
 | [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
+| [OM / XMM-Newton](https://en.wikipedia.org/wiki/XMM-Newton#Optical_Monitor) | 30 cm | 17′ | Visible, UV |
 | WISE | 40 cm | 47′ | MIR, NIR |
 | [HiRISE / MRO](https://www.uahirise.org/specs/) | 50 cm | 1°.14 | NIR, Visible |
 | GALEX | 50 cm | 1°.2 | UV |
