@@ -245,7 +245,7 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 
 The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions.
 
-## Imagers
+## Imagers (and photometers and spectrometers)
 
 Imaging tasks require, among other things:
 - that enough light from the target make it to the sensor;
@@ -256,6 +256,22 @@ The primary characteristics that are relevant to those requirements are aperture
 Greater aperture grants more light, and a greater maximal resolution; however, a larger aperture directly leads to a bulkier and heavier part.
 
 A narrower field of view allows for higher resolution (within the diffraction limit), but leads to lower coverage of extended targets.
+
+Another characteristic that influences mission constraints and repurposability is the set of wavelengths imaged by the instruments. For the sake of simplicity, we can discretize that in a few bands:
+
+- UV;
+- Visible;
+- NIR;
+- MIR;
+- FIR.
+
+TODO(define the wavelength ranges).
+
+Support for some set of bands can be a VAB tweakable.
+The tradeoffs that discourage giving every telescope instruments for FIR to UV are:
+- instruments add mass, so you should not bring an instrument that will not be usable;
+- IR bands come with thermal constraints;
+- supporting few bands makes it possible use mirror coatings that are more performant in those bands (but catastrophic in the others), e.g., Ag for visible, or Au for NIR & MIR, instead of Al.
 
 #### Formulæ
 
@@ -284,9 +300,28 @@ Note that, outside of radio which is treated separately, 𝜆 ≪ 𝑑, so 𝜃 
 In particular, when observing a planetary surface from a distance ℎ ([ℎ] = m), the best achievable spatial resolution is
 > 1.22 ℎ 𝜆 / 𝑑.
 
-TODO(egg): FoV and resolution: we should probably not model sensor characteristics, but for the sake of sanity in computing thresholds we should probably use some fixed reference sensor.
+TODO(egg): FoV and resolution: we should probably not model sensor characteristics, but for the sake of sanity in computing thresholds we should probably use some fixed reference sensor
 
 #### Survey of imagers
+
+| Telescope| Aperture | FoV | Bands |
+|---|---|---|---|
+| [MARCI / MRO](https://mars.nasa.gov/mro/mission/instruments/marci/) | < 1 mm | 180° | Visible, UV |
+| [CTX / MRO](https://mars.nasa.gov/mro/mission/instruments/ctx/) | 10.8 cm | 6° | Visible |
+| [LoRRI / NH](https://en.wikipedia.org/wiki/Long_Range_Reconnaissance_Imager) | 20.8 cm | 0°.29 | Visible |
+| [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
+| WISE | 40 cm | 47′ | MIR, NIR |
+| [HiRISE / MRO](https://www.uahirise.org/specs/) | 50 cm | 1°.14 | NIR, Visible |
+| GALEX | 50 cm | 1°.2 | UV |
+| IRAS | 57 cm | [~5′](https://irsa.ipac.caltech.edu/IRASdocs/iras_mission.html) | MIR, FIR |
+| [ISO](https://en.wikipedia.org/wiki/Infrared_Space_Observatory) | 60 cm | 3′ per instrument | FIR, MIR, NIR |
+| [SST](https://en.wikipedia.org/wiki/Spitzer_Space_Telescope) | 85 cm | ~5′ ([IRAC](https://irsa.ipac.caltech.edu/data/SPITZER/docs/irac/highleveloverview/), [MIPS](https://irsa.ipac.caltech.edu/data/SPITZER/docs/mips/highleveloverview/)) | FIR, MIR, NIR |
+| [Kepler](https://en.wikipedia.org/wiki/Kepler_space_telescope) | 95 cm | ~11° (115 deg<sup>2</sup>) | Visible |
+| [HST](https://en.wikipedia.org/wiki/Hubble_Space_Telescope) | 2.4 m | [160″ for WFC3 UVIS](https://spacetelescope.org/about/general/instruments/wfc3/) ([complicated](https://hubblesite.org/image/4522/spacecraft)) | NIR, Visible, UV |
+| [Herschel](https://en.wikipedia.org/wiki/Herschel_Space_Observatory) | 3.5 m | [~5′](https://www.herschel.caltech.edu/page/instruments) | FIR |
+| JWST | 6.5 m | [3′](https://www.cosmos.esa.int/web/jwst-nirspec/home-old) | MIR, NIR |
+
+What do we do about instruments that scan by spinning the spacecraft (SEVIRI, Gaia, etc.)?
 
 TODO(egg): flesh this out.
 
