@@ -278,6 +278,9 @@ TODO(egg): define the wavelength ranges; can we get away with just NIR & FIR?
 
 #### Game mechanics for optical imagers
 
+The modeling of the instruments has to be oversimplified. KSP’s part-based approach means that we cannot do anything really in-depth when it comes to instrument design, and the goal here is not to make the player play a game of tweakables.
+As a result, the only thing that we model is those that materially affect mission design and cross-mission reusability, with a focus on orbit design.
+
 Support for some set of bands can be a VAB tweakable.
 The tradeoffs that discourage giving every telescope instruments for FIR to UV are:
 - instruments add mass, so you should not bring an instrument that will not be usable;
@@ -288,12 +291,14 @@ The FoV should be a VAB tweakable as well; since we are not modelling the effect
 
 What remains is apertures; we need a selection of parts to cover the different apertures, from the webcam-sized MARCI to the HST which is the size of a Rockomax Jumbo64.
 
-Scanning instruments look different, have extra mass from the mechanical components; they must have dedicated parts. They can have a much broader field of view at similar apertures.
+Scanning instruments look different, have extra mass from the mechanical components; they must have dedicated parts, as they can have a much broader field of view at similar apertures. The range of apertures here is smaller (nobody is going to fly the Mount Palomar Hale Telescope on its mount, and at smaller aperture wide pushbrooms can be constructed with optics), so we can probably get away with only a couple of parts.
+
 We ignore asymmetric fields of views, both from fixed and scanning imagers. The main reason for that is that handling that would require attitude control (including in timewarp), which does not exist in stock (nor in Principia at the moment).
 The swath of a cone is similar to that of a cross-track pushbroom, so this is close enough for low-orbit imaging; for high-orbit (e.g., GEO) imaging, spinning the satellite can be used to create a swath, see, e.g. COBE, MSG, etc.
 Note that this spin-induced scan can be combined with a scanning instrument for a two-dimensional scan (e.g., SEVIRI on MSG).
 
-TODO(egg): Do we want to model coronagraph occultation? A Lyot coronagraph has a minimum usable distance (and the same coronagraph looks at higher levels of the corona if it is used further away), so modeling that seems interesting for mission constraints.
+TODO(egg): Do we want to model coronagraph occultation? A Lyot coronagraph has a minimum usable distance (and the same coronagraph looks at higher levels of the corona if it is used further away), so modeling that seems interesting for mission constraints. 
+A tweakable toggle for Lyot coronagraph seems OK
 
 #### Formulæ
 
@@ -338,8 +343,8 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 | [Mariner 10 (WAC)](https://sci-hub.tw/https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/JB080i017p02357) | 13 mm? (50 mm fl) | 11° x 14° | ~Visible |
 | [HI1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 16 mm | ~19° (12 to 84 solar radii) | Visible |
 | [HI2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 21 mm | ~60° (66 to 318 solar radii) | Visible |
-| [Cor2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 30.5 mm | ~8° (15 solar radii) - occultation | Visible |
-| [Cor1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 36 mm | ~2°.1 (4 solar radii) - occultation | Visible |
+| [Cor2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 30.5 mm | ~8° (15 solar radii - occultation at 1.25) | Visible |
+| [Cor1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 36 mm | ~2°.1 (4 solar radii - occultation at 2) | Visible |
 | [WISPR inner/ PSP](https://en.wikipedia.org/wiki/WISPR) | 42 mm | 40° | Visible |
 | [WISPR outer / PSP](https://en.wikipedia.org/wiki/WISPR) | 51 mm |  58° | Visible |
 | [Voyager ISS (wide angle camera)](https://sci-hub.tw/10.1117/12.7972560) | 57 mm? | 3°.2 | ~Visible (some NUV) |
