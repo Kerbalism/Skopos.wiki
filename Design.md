@@ -276,7 +276,7 @@ Within the optical range, a characteristic that influences mission constraints a
 
 TODO(egg): define the wavelength ranges; can we get away with just NIR & FIR?
 
-#### Mechanics
+#### Game mechanics for optical imagers
 
 Support for some set of bands can be a VAB tweakable.
 The tradeoffs that discourage giving every telescope instruments for FIR to UV are:
@@ -286,7 +286,14 @@ The tradeoffs that discourage giving every telescope instruments for FIR to UV a
 
 The FoV should be a VAB tweakable as well; since we are not modelling the effects on weight of silly optics (a 2.4 m fisheye lens would be heavy), we should set a smaller upper limit on large apertures (2′.5 to 12° covers the HST-to-Kepler range), and a larger one for smaller instruments (see the survey below; up to at least 25° at 10 cm to cover TESS, 60° at 5 cm for solar imagers, and all the way to 180° on the tiny MARCI).
 
-TODO(egg): Scanning instruments must be handled separately.
+What remains is apertures; we need a selection of parts to cover the different apertures, from the webcam-sized MARCI to the HST which is the size of a Rockomax Jumbo64.
+
+Scanning instruments look different, have extra mass from the mechanical components; they must have dedicated parts. They can have a much broader field of view at similar apertures.
+We ignore asymmetric fields of views, both from fixed and scanning imagers. The main reason for that is that handling that would require attitude control (including in timewarp), which does not exist in stock (nor in Principia at the moment).
+The swath of a cone is similar to that of a cross-track pushbroom, so this is close enough for low-orbit imaging; for high-orbit (e.g., GEO) imaging, spinning the satellite can be used to create a swath, see, e.g. COBE, MSG, etc.
+Note that this spin-induced scan can be combined with a scanning instrument for a two-dimensional scan (e.g., SEVIRI on MSG).
+
+TODO(egg): Do we want to model coronagraph occultation? A Lyot coronagraph has a minimum usable distance (and the same coronagraph looks at higher levels of the corona if it is used further away), so modeling that seems interesting for mission constraints.
 
 #### Formulæ
 
@@ -306,7 +313,7 @@ where
 is the zero point of apparent bolometric magnitudes (see [Résolution B2 *Sur la recommandation du "point zéro" des échelles de magnitude bolométrique absolue et apparente* adopted at the XXIXth General Assembly of the IAU in 2015](https://www.iau.org/static/resolutions/IAU2015_French.pdf)).
 
 
-TODO(egg): What energy needs to be transferred to the sensor for the target to be observed? At what powers do we get into « fry the sensor » range ?
+TODO(egg): Sensitivity as a function of temperature: what energy needs to be transferred to the sensor for the target to be observed? At what powers do we get into « fry the sensor » range ?
 
 If the observation wavelength is 𝜆 ([𝜆] = m), the diffraction limit (highest possible angular resolution) is
 > 𝜃 = arc sin 1.22 𝜆 / 𝑑 ([𝜃] = rad).
@@ -319,8 +326,7 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 
 #### Survey of optical imagers
 
-For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_fov_labels.jpg, https://stereo.gsfc.nasa.gov/img/euvi_cor1_2_STEREO_fov_lab.jpg.
-
+##### Fixed
 
 <!-- Please keep this list sorted by increasing aperture -->
 | Telescope| Aperture | FoV | Bands |
@@ -330,21 +336,20 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | [Mariner 6 & 7 WAC](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 10 mm | 11° x 14° | Visible (red/green/blue) |
 | [Mariner 9 VIS (WAC)](https://sci-hub.tw/https://doi.org/10.1364/AO.12.001775) | 13 mm | 13°.47 x 10°.45 | ~Visible |
 | [Mariner 10 (WAC)](https://sci-hub.tw/https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/JB080i017p02357) | 13 mm? (50 mm fl) | 11° x 14° | ~Visible |
-| [HI1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 16 mm | ~19° (12 to 84 solar radii) | Visible |
-| [HI2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 21 mm | ~60° (66 to 318 solar radii) | Visible |
-| [Cor2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 30.5 mm | ~8° (15 solar radii) - occultation | Visible |
-| [Cor1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 36 mm | ~2°.1 (4 solar radii) - occultation | Visible |
+| [HI1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 16 mm | ~19° (12 to 84 solar radii) | Visible |
+| [HI2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 21 mm | ~60° (66 to 318 solar radii) | Visible |
+| [Cor2 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 30.5 mm | ~8° (15 solar radii) - occultation | Visible |
+| [Cor1 / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 36 mm | ~2°.1 (4 solar radii) - occultation | Visible |
 | [WISPR inner/ PSP](https://en.wikipedia.org/wiki/WISPR) | 42 mm | 40° | Visible |
 | [WISPR outer / PSP](https://en.wikipedia.org/wiki/WISPR) | 51 mm |  58° | Visible |
 | [Voyager ISS (wide angle camera)](https://sci-hub.tw/10.1117/12.7972560) | 57 mm? | 3°.2 | ~Visible (some NUV) |
 | [Mariner 4 Television Experiment](http://hdl.handle.net/2060/19680019996) | 60 mm | 1°.05 x 1°.05 | Visible (red/green) |
-| [EUVI / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo) | 98 mm | ~0°.9 (1.7 solar radii) | UV |
+| [EUVI / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 98 mm | ~0°.9 (1.7 solar radii) | UV |
 | [TESS](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) individual camera | [10.5 cm](https://heasarc.gsfc.nasa.gov/docs/tess/the-tess-space-telescope.html) | 24° | NIR |
 | [CTX / MRO](https://mars.nasa.gov/mro/mission/instruments/ctx/) | 10.8 cm | 6° | Visible |
 | [Voyager ISS (narrow angle camera)](https://sci-hub.tw/10.1117/12.957423) | 177 mm? | 0°.4 | ~Visible (some NUV) |
 | [Mariner 10 (NAC)](https://sci-hub.tw/https://doi.org/10.1117/12.953923) | 178 mm | 0°.36 x 0°.48 | ~Visible |
 | [Mariner 6 & 7 NAC](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 203.2 mm | 1°.1 x 1°.4 | Visible (green) |
-| [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
 | [LoRRI / NH](https://en.wikipedia.org/wiki/Long_Range_Reconnaissance_Imager) | 20.8 cm | 0°.29 | Visible |
 | [Mariner 9 VIS (NAC)](https://sci-hub.tw/https://doi.org/10.1364/AO.12.001775) | 213 mm | 1°.41 x 1°.09 | ~Visible (green) |
 | [OM / XMM-Newton](https://en.wikipedia.org/wiki/XMM-Newton#Optical_Monitor) | 30 cm | 17′ | Visible, UV |
@@ -352,7 +357,6 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | WISE | 40 cm | 47′ | MIR, NIR |
 | [HiRISE / MRO](https://www.uahirise.org/specs/) | 50 cm | 1°.14 | NIR, Visible |
 | GALEX | 50 cm | 1°.2 | UV |
-| [SEVIRI / MSG](https://www.eumetsat.int/website/home/Satellites/CurrentSatellites/Meteosat/MeteosatDesign/index.html) | [50 cm](http://www.esa.int/esapub/bulletin/bullet111/chapter4_bul111.pdf) | 22° | MIR, NIR, Visible |
 | IRAS | 57 cm | [~5′](https://irsa.ipac.caltech.edu/IRASdocs/iras_mission.html) | MIR, FIR |
 | [ISO](https://en.wikipedia.org/wiki/Infrared_Space_Observatory) | 60 cm | 3′ per instrument | FIR, MIR, NIR |
 | [SST](https://en.wikipedia.org/wiki/Spitzer_Space_Telescope) | 85 cm | ~5′ ([IRAC](https://irsa.ipac.caltech.edu/data/SPITZER/docs/irac/highleveloverview/), [MIPS](https://irsa.ipac.caltech.edu/data/SPITZER/docs/mips/highleveloverview/)) | FIR, MIR, NIR |
@@ -360,6 +364,13 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | [HST](https://en.wikipedia.org/wiki/Hubble_Space_Telescope) | 2.4 m | [160″ for WFC3 UVIS](https://spacetelescope.org/about/general/instruments/wfc3/) ([complicated](https://hubblesite.org/image/4522/spacecraft)) | NIR, Visible, UV |
 | [Herschel](https://en.wikipedia.org/wiki/Herschel_Space_Observatory) | 3.5 m | [~5′](https://www.herschel.caltech.edu/page/instruments) | FIR |
 | JWST | 6.5 m | [3′](https://www.cosmos.esa.int/web/jwst-nirspec/home-old) | MIR, NIR |
+
+* For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_fov_labels.jpg, https://stereo.gsfc.nasa.gov/img/euvi_cor1_2_STEREO_fov_lab.jpg.
+
+##### Scanning 
+
+| [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
+| [SEVIRI / MSG](https://www.eumetsat.int/website/home/Satellites/CurrentSatellites/Meteosat/MeteosatDesign/index.html) | [50 cm](http://www.esa.int/esapub/bulletin/bullet111/chapter4_bul111.pdf) | 22° | MIR, NIR, Visible |
 
 TODO(egg): flesh this out.
 
