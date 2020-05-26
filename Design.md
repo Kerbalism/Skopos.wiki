@@ -245,7 +245,7 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 
 The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions.
 
-## Optical imagers
+## Imagers
 
 Imaging tasks require, among other things:
 - that enough light from the target make it to the sensor;
@@ -257,7 +257,16 @@ Greater aperture grants more light, and a greater maximal resolution; however, a
 
 A narrower field of view allows for higher resolution (within the diffraction limit), but leads to lower coverage of extended targets.
 
-Another characteristic that influences mission constraints and repurposability is the set of wavelengths imaged by the instruments. For the sake of simplicity, we can discretize that in a few bands:
+We first split the electromagnetic spectrum in three regions that require a fundamentally different optical train, in such a way that hardware that observes in one region cannot observe far in the others:
+- Optical: infrared through ultraviolet, with conventional optics: various classic reflectors, refractors at small apertures, the occasional catadioptric design;
+- X-ray: grazing incidence optics, i.e., [Wolter telescopes](https://en.wikipedia.org/wiki/Wolter_telescope);
+- Microwave: the land of antennæ, with feed horns and other radio magic.
+
+While there is some overlap, e.g., [ROSAT WFC](https://heasarc.gsfc.nasa.gov/docs/rosat/wfc.html) and [ALEXIS](https://directory.eoportal.org/web/eoportal/satellite-missions/a/alexis) observe in a similar EUV/ultra-soft X-ray band, with the former being a Wolter telescope and the latter a Cassegrain layout with special coatings, most instruments fall squarely in one category or the other, and spacecraft that need to image across those boundaries carry multiple optical trains: DIRBE (IR) and DMR (microwave) on COBE, OM (visible & UV) and the main telescope (X-ray) on XMM-Newton.
+
+### Optical imagers
+
+Within the optical range, a characteristic that influences mission constraints and repurposability is the set of wavelengths imaged by the instruments. For the sake of simplicity, we can discretize that in a few bands:
 
 - UV;
 - Visible;
@@ -265,13 +274,19 @@ Another characteristic that influences mission constraints and repurposability i
 - MIR;
 - FIR.
 
-TODO(define the wavelength ranges).
+TODO(egg): define the wavelength ranges; can we get away with just NIR & FIR?
+
+#### Mechanics
 
 Support for some set of bands can be a VAB tweakable.
 The tradeoffs that discourage giving every telescope instruments for FIR to UV are:
 - instruments add mass, so you should not bring an instrument that will not be usable;
 - IR bands come with thermal constraints;
 - supporting few bands makes it possible use mirror coatings that are more performant in those bands (but catastrophic in the others), e.g., Ag for visible, or Au for NIR & MIR, instead of Al.
+
+The FoV should be a VAB tweakable as well; since we are not modelling the effects on weight of silly optics (a 2.4 m fisheye lens would be heavy), we should set a smaller upper limit on large apertures (2′.5 to 12° covers the HST-to-Kepler range), and a larger one for smaller instruments (see the survey below; up to at least 25° at 10 cm to cover TESS, 60° at 5 cm for solar imagers, and all the way to 180° on the tiny MARCI).
+
+TODO(egg): Scanning instruments must be handled separately.
 
 #### Formulæ
 
@@ -302,7 +317,7 @@ In particular, when observing a planetary surface from a distance ℎ ([ℎ] = m
 
 TODO(egg): FoV and resolution: we should probably not model sensor characteristics, but for the sake of sanity in computing thresholds we should probably use some fixed reference sensor
 
-#### Survey of imagers
+#### Survey of optical imagers
 
 For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_fov_labels.jpg, https://stereo.gsfc.nasa.gov/img/euvi_cor1_2_STEREO_fov_lab.jpg.
 
@@ -311,6 +326,7 @@ For the layout of the STEREO FoVs, see https://stereo.gsfc.nasa.gov/img/secchi_f
 | Telescope| Aperture | FoV | Bands |
 |---|---|---|---|
 | [MARCI / MRO](https://mars.nasa.gov/mro/mission/instruments/marci/) | < 1 mm | 180° | Visible, UV |
+| [JCM / Juno](https://www.missionjuno.swri.edu/pub/e/downloads/JunoCam_Junos_Outreach_Camera.pdf) | ~3.5 mm (11 mm focal T/3.2) | 58° | NIR, Visible |
 | [Mariner 6 & 7 WAC](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 10 mm | 11° x 14° | Visible (red/green/blue) |
 | [Mariner 9 VIS (WAC)](https://sci-hub.tw/https://doi.org/10.1364/AO.12.001775) | 13 mm | 13°.47 x 10°.45 | ~Visible |
 | [Mariner 10 (WAC)](https://sci-hub.tw/https://agupubs.onlinelibrary.wiley.com/doi/abs/10.1029/JB080i017p02357) | 13 mm? (50 mm fl) | 11° x 14° | ~Visible |
@@ -363,9 +379,9 @@ Other characteristics that constrain mission design/applicability to a mission a
 
 Note that some Earth observation instruments achieve a very wide (and asymmetric) effective field of view by scanning. Aside from scanning contributing to weight, we should probably just treat that as being an imaging system with a very wide field of view, and not worry about the specifics of scanning.
 
-## X-ray telescopes
+### X-ray telescopes
 
-## Radiometers
+### Imaging radiometers
 
 ## Radars
 
