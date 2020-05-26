@@ -279,7 +279,7 @@ TODO(egg): define the wavelength ranges; can we get away with just NIR & FIR?
 #### Game mechanics for optical imagers
 
 The modeling of the instruments has to be oversimplified. KSP’s part-based approach means that we cannot do anything really in-depth when it comes to instrument design, and the goal here is not to make the player play a game of tweakables.
-As a result, the only thing that we model is those that materially affect mission design and cross-mission reusability, with a focus on orbit design.
+As a result, the only things that we model are those that materially affect mission design and cross-mission reusability, with a focus on orbit design.
 
 Support for some set of bands can be a VAB tweakable.
 The tradeoffs that discourage giving every telescope instruments for FIR to UV are:
