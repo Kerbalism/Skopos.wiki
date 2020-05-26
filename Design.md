@@ -259,10 +259,10 @@ A narrower field of view allows for higher resolution (within the diffraction li
 
 We first split the electromagnetic spectrum in three regions that require a fundamentally different optical train, in such a way that hardware that observes in one region cannot observe far in the others:
 - Optical: infrared through ultraviolet, with conventional optics: various classic reflectors, refractors at small apertures, the occasional catadioptric design;
-- X-ray: grazing incidence optics, i.e., [Wolter telescopes](https://en.wikipedia.org/wiki/Wolter_telescope);
+- X-ray & EUV: grazing incidence optics, i.e., [Wolter telescopes](https://en.wikipedia.org/wiki/Wolter_telescope), or normal incidence multilayer coated optics;
 - Microwave: the land of antennæ, with feed horns and other radio magic.
 
-While there is some overlap, e.g., [ROSAT WFC](https://heasarc.gsfc.nasa.gov/docs/rosat/wfc.html) and [ALEXIS](https://directory.eoportal.org/web/eoportal/satellite-missions/a/alexis) observe in a similar EUV/ultra-soft X-ray band, with the former being a Wolter telescope and the latter a Cassegrain layout with special coatings, most instruments fall squarely in one category or the other, and spacecraft that need to image across those boundaries carry multiple optical trains: DIRBE (IR) and DMR (microwave) on COBE, OM (visible & UV) and the main telescope (X-ray) on XMM-Newton.
+Most instruments fall squarely in one category or the other, and spacecraft that need to image across those boundaries carry multiple optical trains: DIRBE (IR) and DMR (microwave) on COBE, OM (visible & UV) and the main telescope (X-ray) on XMM-Newton.
 
 ### Optical imagers
 
@@ -290,6 +290,9 @@ The tradeoffs that discourage giving every telescope instruments for FIR to UV a
 The FoV should be a VAB tweakable as well; since we are not modelling the effects on weight of silly optics (a 2.4 m fisheye lens would be heavy), we should set a smaller upper limit on large apertures (2′.5 to 12° covers the HST-to-Kepler range), and a larger one for smaller instruments (see the survey below; up to at least 25° at 10 cm to cover TESS, 60° at 5 cm for solar imagers, and all the way to 180° on the tiny MARCI).
 
 What remains is apertures; we need a selection of parts to cover the different apertures, from the webcam-sized MARCI to the HST which is the size of a Rockomax Jumbo64.
+
+Quoth the raptor:
+> <@𒀯 𒄷 𒄈𒀭𒁇> example telescope sizes: 0.1 m (probe), 0.3 m (large probe, small telescope), 0.9 m (Spitzerish), 2.7 m (better HST), ~~5.4 m (smol JWST)~~ 8.1 m (chonk LUVOIR-B)
 
 Scanning instruments look different, have extra mass from the mechanical components; they must have dedicated parts, as they can have a much broader field of view at similar apertures. The range of apertures here is smaller (nobody is going to fly the Mount Palomar Hale Telescope on its mount, and at smaller aperture wide pushbrooms can be constructed with optics), so we can probably get away with only a couple of parts.
 
@@ -349,7 +352,6 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 | [WISPR outer / PSP](https://en.wikipedia.org/wiki/WISPR) | 51 mm |  58° | Visible |
 | [Voyager ISS (wide angle camera)](https://sci-hub.tw/10.1117/12.7972560) | 57 mm? | 3°.2 | ~Visible (some NUV) |
 | [Mariner 4 Television Experiment](http://hdl.handle.net/2060/19680019996) | 60 mm | 1°.05 x 1°.05 | Visible (red/green) |
-| [EUVI / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 98 mm | ~0°.9 (1.7 solar radii) | UV |
 | [TESS](https://en.wikipedia.org/wiki/Transiting_Exoplanet_Survey_Satellite) individual camera | [10.5 cm](https://heasarc.gsfc.nasa.gov/docs/tess/the-tess-space-telescope.html) | 24° | NIR |
 | [CTX / MRO](https://mars.nasa.gov/mro/mission/instruments/ctx/) | 10.8 cm | 6° | Visible |
 | [Voyager ISS (narrow angle camera)](https://sci-hub.tw/10.1117/12.957423) | 177 mm? | 0°.4 | ~Visible (some NUV) |
@@ -377,25 +379,11 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 | [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
 | [SEVIRI / MSG](https://www.eumetsat.int/website/home/Satellites/CurrentSatellites/Meteosat/MeteosatDesign/index.html) | [50 cm](http://www.esa.int/esapub/bulletin/bullet111/chapter4_bul111.pdf) | 22° | MIR, NIR, Visible |
 
-TODO(egg): flesh this out.
-
-The primary relevant characteristic here is aperture (bigger means bulkier and heavier part). This determines the diffraction limit, and thus the greatest achievable resolution. This also determines how much light gets into the telescope (which sets constraints in both directions: pointing a narrow telescope at a distant planet or the deep sky will yield nothing of interest, pointing a wide telescope at the Sun will fry it).
-
-Quoth the raptor:
-> <@𒀯 𒄷 𒄈𒀭𒁇> example telescope sizes: 0.1 m (probe), 0.3 m (large probe, small telescope), 0.9 m (Spitzerish), 2.7 m (better HST), 5.4 m (smol JWST) 
-
-For comparison, apertures of the downward-pointing persuasion: VIIRS, 19.1 cm; HiRISE, 50 cm; [SEVIRI, 50 cm](https://www.eumetsat.int/website/wcm/idc/groups/ops/documents/document/mday/mde1/~edisp/pdf_ten_msg_seviri_instrument.pdf).
-
-Apertures for solar observation instruments [on STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo):
-- Coronagraph imagers: COR1, 36 mm; COR2, 30.5 mm;
-- Heliospheric imagers: HI-1, 16 mm; HI-2, 21 mm;
-- EUVI: 98 mm.
-
-Other characteristics that constrain mission design/applicability to a mission are field of view and wavelengths.
-
-Note that some Earth observation instruments achieve a very wide (and asymmetric) effective field of view by scanning. Aside from scanning contributing to weight, we should probably just treat that as being an imaging system with a very wide field of view, and not worry about the specifics of scanning.
-
 ### X-ray telescopes
+
+| [EUVI / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 98 mm | ~0°.9 (1.7 solar radii) | UV |
+
+TODO: add WFC / ROSAT, EIT / SOHO, ALEXIS, XMM-Newton, CXO
 
 ### Imaging radiometers
 
