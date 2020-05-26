@@ -298,7 +298,7 @@ The swath of a cone is similar to that of a cross-track pushbroom, so this is cl
 Note that this spin-induced scan can be combined with a scanning instrument for a two-dimensional scan (e.g., SEVIRI on MSG).
 
 TODO(egg): Do we want to model coronagraph occultation? A Lyot coronagraph has a minimum usable distance (and the same coronagraph looks at higher levels of the corona if it is used further away), so modeling that seems interesting for mission constraints. 
-A tweakable toggle for Lyot coronagraph seems OK
+A tweakable toggle for Lyot coronagraph seems OK, a slider for its field seems messy; maybe we should give the occlusion a fixed fraction of the field.
 
 #### Formulæ
 
