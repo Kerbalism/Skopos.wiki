@@ -289,10 +289,15 @@ The tradeoffs that discourage giving every telescope instruments for FIR to UV a
 
 The FoV should be a VAB tweakable as well; since we are not modelling the effects on weight of silly optics (a 2.4 m fisheye lens would be heavy), we should set a smaller upper limit on large apertures (2′.5 to 12° covers the HST-to-Kepler range), and a larger one for smaller instruments (see the survey below; up to at least 25° at 10 cm to cover TESS, 60° at 5 cm for solar imagers, and all the way to 180° on the tiny MARCI).
 
-What remains is apertures; we need a selection of parts to cover the different apertures, from the webcam-sized MARCI to the HST which is the size of a Rockomax Jumbo64.
+What remains is apertures; we need a selection of parts to cover the different apertures, from the webcam-sized MARCI to the HST which is the size of a Rockomax Jumbo-64.
 
 Quoth the raptor:
 > <@𒀯 𒄷 𒄈𒀭𒁇> example telescope sizes: 0.1 m (probe), 0.3 m (large probe, small telescope), 0.9 m (Spitzerish), 2.7 m (better HST), ~~5.4 m (smol JWST)~~ 8.1 m (chonk LUVOIR-B)
+
+To that we must add at least a 30 mm camera, and a 10 mm one wouldn’t hurt.
+In terms of looks, the 30 cm through 2.7 m ones can look like a classic space telescope (Spitzer, HST, Kepler, etc.), the real life looks of the smaller ones vary, from long cylinders to something more akin to a video camera.
+A camera seems like a nice distinct look (since the telescopes already look like cylinders).
+The 8.1 m telescope should ideally have a JWSTesque look (at those sizes, you typically don’t have an optical tube assembly).
 
 Scanning instruments look different, have extra mass from the mechanical components; they must have dedicated parts, as they can have a much broader field of view at similar apertures. The range of apertures here is smaller (nobody is going to fly the Mount Palomar Hale Telescope on its mount, and at smaller aperture wide pushbrooms can be constructed with optics), so we can probably get away with only a couple of parts.
 
