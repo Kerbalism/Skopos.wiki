@@ -364,6 +364,7 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 | [Mariner 6 & 7 NAC](https://ntrs.nasa.gov/archive/nasa/casi.ntrs.nasa.gov/19700009038.pdf) | 203.2 mm | 1°.1 x 1°.4 | Visible (green) |
 | [LoRRI / NH](https://en.wikipedia.org/wiki/Long_Range_Reconnaissance_Imager) | 20.8 cm | 0°.29 | Visible |
 | [Mariner 9 VIS (NAC)](https://sci-hub.tw/https://doi.org/10.1364/AO.12.001775) | 213 mm | 1°.41 x 1°.09 | ~Visible (green) |
+| CoRoT | [27 cm](https://arxiv.org/pdf/2005.14155.pdf) | [2°.8](http://www.esa.int/Science_Exploration/Space_Science/COROT_overview) | Visible |
 | [OM / XMM-Newton](https://en.wikipedia.org/wiki/XMM-Newton#Optical_Monitor) | 30 cm | 17′ | Visible, UV |
 | [EPIC / DSCOVR](https://en.wikipedia.org/wiki/Deep_Space_Climate_Observatory#EPIC) | 30.5 cm | 0°.61 | Visible |
 | WISE | 40 cm | 47′ | MIR, NIR |
