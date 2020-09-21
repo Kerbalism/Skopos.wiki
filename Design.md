@@ -75,6 +75,8 @@ Some orbit choices minimize or eliminate eclipse.
 - Heliocentric orbit; requires lots of Δv, can observe the sun from places other than Earth. The main example is [STEREO](https://en.wikipedia.org/wiki/STEREO).
   Note that probes such as [Helios](https://en.wikipedia.org/wiki/Helios_(spacecraft)), [Ulysses](https://en.wikipedia.org/wiki/Ulysses_(spacecraft)), or [Parker Solar Probe](https://en.wikipedia.org/wiki/Parker_Solar_Probe) are in heliocentric orbits, but are designed for altitude (and, for Ulysses, latitude coverage) constraints that are more akin to planetary science missions than to sustained solar observation missions.
 
+- Earth-Sun L4/L5: An early plan for STEREO; see also [LUCI aboard Lagrange](https://arxiv.org/abs/2009.04788). TODO(egg): elaborate.
+
 - Inclined geosynchronous orbit; eclipse season (up to 72 min per revolution) twice a year. Example: [SDO](https://en.wikipedia.org/wiki/Solar_Dynamics_Observatory).
 
 Other solar observatories are in miscellaneous low-Earth orbits that do not seek to minimize eclipse. Examples:
