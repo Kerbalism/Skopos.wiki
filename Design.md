@@ -118,6 +118,8 @@ The most important features of a survey telescope are field of view and exposure
 Notable slide: https://photos.app.goo.gl/4K8g8HG32cGENk8z9
 sourced from an STScI talk: https://cloudproject.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=768b2761-a534-4026-b644-a9e40150ccd2
 
+TODO(egg): look at https://www.iau.org/static/science/scientific_bodies/working_groups/267/report-uva-wg-20200730.pdf.
+
 #### Special considerations for infrared astronomy
 Compared with optical telescopes, the primary problem is cooling. Aside perhaps from [Hubble](https://en.wikipedia.org/wiki/Hubble_Space_Telescope) (which only goes out to 1.6 μm, and only gained that ability after the second servicing mission) and early iterations of [SIRTF](https://en.wikipedia.org/wiki/Spitzer_Space_Telescope) (which would have been brought back to earth for maintenance and refilling coolant every few weeks), infrared instruments make extensive use of passive cooling, and are exclusively placed in orbits to mitigate heating from the Earth and Sun. Several orbits are used to this end.
 
