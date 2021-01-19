@@ -386,11 +386,15 @@ TODO(egg): FoV and resolution: we should probably not model sensor characteristi
 
 ##### Scanning 
 
+| Telescope| Aperture | FoV | Bands |
+|---|---|---|---|
 | [VIIRS / Suomi NPP, NOAA-20](https://en.wikipedia.org/wiki/Visible_Infrared_Imaging_Radiometer_Suite) | 19.1 cm | ~120° | MIR, NIR, Visible |
 | [SEVIRI / MSG](https://www.eumetsat.int/website/home/Satellites/CurrentSatellites/Meteosat/MeteosatDesign/index.html) | [50 cm](http://www.esa.int/esapub/bulletin/bullet111/chapter4_bul111.pdf) | 22° | MIR, NIR, Visible |
 
 ### X-ray telescopes
 
+| Telescope| Aperture | FoV | Bands |
+|---|---|---|---|
 | [EUVI / SECCHI / STEREO](https://earth.esa.int/web/eoportal/satellite-missions/s/stereo)* | 98 mm | ~0°.9 (1.7 solar radii) | UV |
 
 TODO: add WFC / ROSAT, EIT / SOHO, ALEXIS, XMM-Newton, CXO
