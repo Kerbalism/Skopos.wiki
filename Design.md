@@ -185,6 +185,8 @@ Note that solar elevation not only depends on latitude and mean solar time, but 
 
 ![](https://i.imgur.com/T3L1cTp.png)
 
+See also https://www.researchgate.net/post/How_to_choose_the_range_of_sun_elevation_angles_of_remote_sensing_satellite_collection.
+
 #### Night-time imaging
 
 Some (but not all) instruments can be used for imaging at night as well as in sunlight.
