@@ -86,6 +86,8 @@ Other solar observatories are in miscellaneous low-Earth orbits that do not seek
 - [ようこう](https://en.wikipedia.org/wiki/Yohkoh), inclined 31°;
 - [SORCE](https://en.wikipedia.org/wiki/Solar_Radiation_and_Climate_Experiment), inclined 40°.
 
+TODO(egg): mention high latitudes and things like Ulysses.
+
 #### Example contracts:
 
 All these contracts should be renewable, with better rewards for renewal, to encourage continuity.
