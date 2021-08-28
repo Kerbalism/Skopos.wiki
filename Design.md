@@ -241,6 +241,10 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 
 ### Telecommunications
 
+Telecommunication missions require providing some bandwidth (possibly under some latency constraint) between points on the surface, generally with high availability (with the exception of very early systems, e.g. Telstar).
+These points may be predefined ground stations (Telstar, Early Bird, Молния) or arbitrary individual customers in the serviced area (TVRO and then DTH TV, Iridium, etc.).
+Individual customers equipped with a dish—rather than an omnidirectional antenna—may require fixed pointing.
+
 ## Miscellaneous
 
 ### Microgravity
@@ -412,6 +416,8 @@ TODO: add WFC / ROSAT, EIT / SOHO, ALEXIS, XMM-Newton, CXO
 ### Radar altimeters
 
 ## Transponders
+
+The infrastructure for telecommunications will be based on RA.
 
 ## Clocks
 
