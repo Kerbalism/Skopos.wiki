@@ -1,4 +1,4 @@
-The structure of this section does *not* mirror that of the _Orbits and Missions_ one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions; likewise radio is radio, and the same antenna can be used for communications as well as SAR (example: Magellan high gain).
+The structure of this section does *not* mirror that of the [_Orbits and missions_](Design%3A-Orbits-and-missions) one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions; likewise radio is radio, and the same antenna can be used for communications as well as SAR (example: Magellan high gain).
 
 # Imagers
 
