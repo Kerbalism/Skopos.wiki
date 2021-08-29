@@ -1,4 +1,4 @@
-This document is a design proposal. Σκοπός (translit. _Skopos_; formerly known as/part of KerbalismContracts) was created by SirMortimer to fulfil the technical requirements for its implementation.
+This document is a design proposal. Σκοπός (translit. _Skopos_; formerly known as KerbalismContracts) was created by SirMortimer to fulfil the technical requirements for its implementation.
 
 #### Rationale
 
@@ -242,8 +242,12 @@ TODO(egg): Note in particular the difference in stationkeeping strategies betwee
 ### Telecommunications
 
 Telecommunication missions require providing some bandwidth (possibly under some latency constraint) between points on the surface, generally with high availability (with the exception of very early systems, e.g. Telstar).
-These points may be predefined ground stations (Telstar, Early Bird, Молния) or arbitrary individual customers in the serviced area (TVRO and then DTH TV, Iridium, etc.).
+These points may be predefined ground stations (Telstar 1, Early Bird, Молния) or arbitrary individual customers in the serviced area (TVRO and then DTH TV, Iridium, etc.).
 Individual customers equipped with a dish—rather than an omnidirectional antenna—may require fixed pointing.
+
+For intermittent links (Telstar 1 and 2, Relay 1 and 2) the requirements are likely on pass length and frequency, i.e., x minutes of uninterrupted signal at the requisite bandwidth in any y-hour period.
+
+For continuous links (be that via one or multiple satellites, with ground stations that are tracking or not) the requirement should instead be availability percentage (signal at the requisite bandwidth and latency at least x% of the time).
 
 ## Miscellaneous
 
