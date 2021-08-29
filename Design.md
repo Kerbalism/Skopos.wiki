@@ -423,3 +423,5 @@ Bands must be added beyond what RA already supports (most notably C-band), and i
 
 ## Clocks
 
+See _Performance of new GNSS satellite clocks_, http://dx.doi.org/10.5445/KSP/1000036610, table 4.1, for masses and power draws of various clocks.
+
