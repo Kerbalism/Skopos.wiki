@@ -259,7 +259,7 @@ For continuous links (be that via one or multiple satellites, with ground statio
 
 # Instruments
 
-The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions.
+The structure of this section does *not* mirror that of the preceding one. This is because instruments are similar across very different mission types: Earth observation telescopes and space observatories are [not fundamentally different](https://what-if.xkcd.com/32/), aside from being pointed in different directions; likewise radio is radio, and the same antenna can be used for communications as well as SAR (example: Magellan high gain).
 
 ## Imagers
 
@@ -413,15 +413,13 @@ TODO: add WFC / ROSAT, EIT / SOHO, ALEXIS, XMM-Newton, CXO
 
 ### Imaging radiometers
 
-## Radars
+## Radio
 
-### Synthetic aperture radars
+The infrastructure for radar and telecommunications will be primarily based on RA.
 
-### Radar altimeters
+In the absence of RA it may be possible to fall back to a degraded version of the telecommunications logic; radar will not be an option in the absence of RA.
 
-## Transponders
-
-The infrastructure for telecommunications will be based on RA.
+Bands must be added beyond what RA already supports (most notably C-band), and it may be necessary to duplicate them for various bandwidths; the default channels are quite narrow, since they are built with DSN comms in mind rather than TV broadcast or synthetic aperture radar.
 
 ## Clocks
 
