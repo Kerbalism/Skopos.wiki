@@ -225,9 +225,15 @@ Telecommunication missions require providing some bandwidth (possibly under some
 These points may be predefined ground stations (Telstar 1, Early Bird, Молния) or arbitrary individual customers in the serviced area (TVRO and then DTH TV, Iridium, etc.).
 Individual customers equipped with a dish—rather than an omnidirectional antenna—may require fixed pointing.
 
-For intermittent links (Telstar 1 and 2, Relay 1 and 2) the requirements are likely on pass length and frequency, i.e., x minutes of uninterrupted signal at the requisite bandwidth in any y-hour period.
+For intermittent links (Telstar 1 and 2, Relay 1 and 2) the requirements are likely on pass length and frequency, i.e., x minutes of uninterrupted signal at the requisite bandwidth in any y-hour period (maybe with time of day requirements so the requirement isn’t fulfilled by offering live television at 4 in the morning).
 
 For continuous links (be that via one or multiple satellites, with ground stations that are tracking or not) the requirement should instead be availability percentage (signal at the requisite bandwidth and latency at least x% of the time).
+
+It may make sense to combine this with time-of-day constraints, e.g., broadcast TV with 99% availability between the hours of 07:00 and 01:00, allowing for a gap during night-time; this would only be exploitable in the long run by sun-synchronous orbits or Earth-Sun L<sub>1</sub>/L<sub>2</sub> relays, both of which seem like strange platforms for television, but at the very least it would allow for at earlier start of service on synchronous/semisynchronous networks by launching current-daytime satellites first.
+
+An open question is the extent to which the player should be able to define ground infrastructure. The location of fixed ground stations and geographic area of individual receivers should be part of the contract, but it may make sense for the bands to be the player’s choice (with an incentive for reusing existing infrastructure, e.g., [Экран](https://en.wikipedia.org/wiki/Ekran) did direct-to-home TV on UHF so existing terrestrial TV antennas could be reused).
+
+A player-chosen band makes it possible to do, e.g., direct-to-home TV using non-stationary orbits (in S band, with 1 m fixed dishes pointing to the apogee, 5 satellites in молния orbit or 4 in supertundra will provide constant 24 h coverage), which may be interesting for customers and launch sites at higher latitudes.
 
 # Miscellaneous
 
