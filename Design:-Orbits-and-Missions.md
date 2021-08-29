@@ -1,5 +1,3 @@
-# Orbits and missions
-
 In this section, we propose some contracts mirroring real-life mission objectives, highlighting relevant mission constraints and providing examples of the ways in which the objectives have been met in various missions.
 
 This section is heavily inspired by Capderou’s 2012 book [*Satellites : de Kepler au GPS*](https://twitter.com/eggleroy/status/1123556005042970624); the title of the section is drawn from Capderou’s [earlier book](https://insu.cnrs.fr/fr/satellites-orbites-et-missions)).
@@ -13,9 +11,9 @@ We group the missions in three main categories:
 
 A [fourth section](#miscellaneous) contains miscellaneous missions that did not really fit into that classification.
 
-## Space observatories
+# Space observatories
 
-### Solar observation
+## Solar observation
 
 The primary constraint for a solar observatory is, obviously, that the spacecraft have a direct line of sight to the Sun.
 
@@ -70,7 +68,7 @@ Other solar observatories are in miscellaneous low-Earth orbits that do not seek
 
 TODO(egg): mention high latitudes and things like Ulysses.
 
-#### Example contracts:
+### Example contracts:
 
 All these contracts should be renewable, with better rewards for renewal, to encourage continuity.
 
@@ -84,11 +82,11 @@ All these contracts should be renewable, with better rewards for renewal, to enc
 
 
 
-### Solar system observation
+## Solar system observation
 
-### Deep sky observation
+## Deep sky observation
 
-#### Survey telescopes
+### Survey telescopes
 The most important features of a survey telescope are field of view and exposure duration. Orbits are chosen based off of a balance of availability of portions of the sky and ease of bringing data back down.
 
 - TESS's 13.7 day Lunar Resonant Orbit (P/2) is a good exotic orbit case study:
@@ -104,7 +102,7 @@ sourced from an STScI talk: https://cloudproject.hosted.panopto.com/Panopto/Page
 
 TODO(egg): look at https://www.iau.org/static/science/scientific_bodies/working_groups/267/report-uva-wg-20200730.pdf.
 
-#### Special considerations for infrared astronomy
+## Special considerations for infrared astronomy
 Compared with optical telescopes, the primary problem is cooling. Aside perhaps from [Hubble](https://en.wikipedia.org/wiki/Hubble_Space_Telescope) (which only goes out to 1.6 μm, and only gained that ability after the second servicing mission) and early iterations of [SIRTF](https://en.wikipedia.org/wiki/Spitzer_Space_Telescope) (which would have been brought back to earth for maintenance and refilling coolant every few weeks), infrared instruments make extensive use of passive cooling, and are exclusively placed in orbits to mitigate heating from the Earth and Sun. Several orbits are used to this end.
 
 - Sun-Synchronous orbit; Requires the least ΔV, and keeps the sun in a consistent location (if somewhat away from the earth). *Requires extended-body gravity.*
@@ -127,29 +125,29 @@ TODO: discuss misc orbits (ISO's highly eccentric 24 hour orbit, [the high earth
 
 TODO: the constraints for CoRoT are well documented, e.g., https://corot.cnes.fr/fr/COROT/Fr/contraintes_mission.htm; mention that.
 
-## Earth observation
+# Earth observation
 
-### General considerations
+## General considerations
 
 Many kinds of instruments are involved in Earth observation, and some of the constraints that affect the choice of orbit come from intrinsic properties of the instruments.
 
-#### Altitude
+### Altitude
 
 High resolution imaging, as well as most non-imaging Earth observation instruments (radars, scatterometers, lidars, etc.) require that the satellite be at LEO altitudes; while some sets of constraints (especially in meteorology) are better satisfied by GEO, most solutions are LEO.
 
-#### Power
+### Power
 
 Some instruments are power-hungry (radars, [scatterometers](https://en.wikipedia.org/wiki/Scatterometer)), and require that eclipse (where the solar panels cannot provide power) be rare and brief.  For low orbits, this favours a crepuscular sun-synchronous orbit.
 
-#### Instrument swath
+### Instrument swath
 
 Together with considerations of cycle and sub-cycle length, this is one of the main constraints on phasing: one generally requires that most of the Earth be observed at regular interval, so that the interval between neighbouring ground tracks should be less than the swath.
 
-#### Altimetric oceanography
+### Altimetric oceanography
 
 For some satellites, the orbit should *not* be sun-synchronous: in particular oceanographic satellites that perform altimetry, such as TOPEX/Poséidon, Jason-1 and -2, or SWOT (planned), need to observe the oceans under varied solar angles so as not to be biased by tides.
 
-#### Illumination of the observed area
+### Illumination of the observed area
 
 This is one of the main reason for non-crepuscular sun-synchronous orbits: imaging requires sunlight at a reasonably high angle (minimal solar elevations considered usable range from 10° to 30° depending on the application).
 
@@ -171,7 +169,7 @@ Note that solar elevation not only depends on latitude and mean solar time, but 
 
 See also https://www.researchgate.net/post/How_to_choose_the_range_of_sun_elevation_angles_of_remote_sensing_satellite_collection.
 
-#### Night-time imaging
+### Night-time imaging
 
 Some (but not all) instruments can be used for imaging at night as well as in sunlight.
 
@@ -185,23 +183,23 @@ Night-time imagery from EROS B is commercially available. [This chart](https://a
 
 Night-time imaging should probably be considered a separate experiment from the KSP point of view: even if done in the same band, the products of nighttime observation generally have distinct uses, and are not substitutes for daytime imaging; daytime imaging has broader uses, and should probably be worth more in contracts and science all other things being equal.
 
-#### Sun glint
+### Sun glint
 
-### Monitoring
+## Monitoring
 
-#### Meteorology
+### Meteorology
 
-### Targeted observation
+## Targeted observation
 
-### Applicability to planetary science
+## Applicability to planetary science
 
-## Infrastructure
+# Infrastructure
 
-### Navigation satellite systems
+## Navigation satellite systems
 
-#### Exotic systems (TRANSIT, 北斗一号)
+### Exotic systems (TRANSIT, 北斗一号)
 
-### TRANSIT
+#### TRANSIT
 
 See https://www.ion.org/museum/files/TransitBooklet.pdf.
 > A usable satellite pass will be above the horizon between 10 and 18 minutes, which determines the number of Doppler counts acquired. Typically 20 to 40 counts will be collected by modern equipment.
@@ -209,7 +207,7 @@ See https://www.ion.org/museum/files/TransitBooklet.pdf.
 The requirement is roughly "At latitudes lower than φ (or perhaps within some geographic region), within any Δt period (max time between fixes), be able to see a satellite for at least δt (pass duration), and during that time its radial velocity should change by Δv".
 There is a complication induced by the requirement of known altitude for positioning: passes at higher elevations will lead to a higher position error from the same error in altitude, so there is some sort of DOP thingy going on here. TODO(egg): derive a formula for that.
 
-#### Systems based on timing and ranging
+### Systems based on timing and ranging
 
 https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation)
 
@@ -221,7 +219,7 @@ TODO(egg): I am not completely sure how to compute reasonable pseudorange errors
 
 TODO(egg): Note in particular the difference in stationkeeping strategies between GPS, whose orbits are heavily perturbed by resonances with the geopotential, and whose planes are not kept (variation in Ω by a couple of degrees within satellites that are nominally part of the same plane, irregular spacing along-plane), and the more tightly-controlled ГЛОНАСС and Galileo (which have longer recurrence cycles). This makes it clear that a contract ought not require closely adhering to specific orbits (lest the real GPS fail such a contract). 
 
-### Telecommunications
+## Telecommunications
 
 Telecommunication missions require providing some bandwidth (possibly under some latency constraint) between points on the surface, generally with high availability (with the exception of very early systems, e.g. Telstar).
 These points may be predefined ground stations (Telstar 1, Early Bird, Молния) or arbitrary individual customers in the serviced area (TVRO and then DTH TV, Iridium, etc.).
@@ -231,10 +229,10 @@ For intermittent links (Telstar 1 and 2, Relay 1 and 2) the requirements are lik
 
 For continuous links (be that via one or multiple satellites, with ground stations that are tracking or not) the requirement should instead be availability percentage (signal at the requisite bandwidth and latency at least x% of the time).
 
-## Miscellaneous
+# Miscellaneous
 
-### Microgravity
+## Microgravity
 
-### Gravitational wave observatories (?)
+## Gravitational wave observatories (?)
 
-### Satellite geodesy (?)
+## Satellite geodesy (?)
