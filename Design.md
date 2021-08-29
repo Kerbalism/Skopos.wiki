@@ -1,4 +1,4 @@
-This document is a design proposal. Σκοπός (formerly known as/part of KerbalismContracts) was created by SirMortimer to fulfil the technical requirements for its implementation.
+This document is a design proposal. Σκοπός (translit. _Skopos_; formerly known as/part of KerbalismContracts) was created by SirMortimer to fulfil the technical requirements for its implementation.
 
 #### Rationale
 
