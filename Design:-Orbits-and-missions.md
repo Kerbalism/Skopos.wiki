@@ -233,6 +233,11 @@ It may make sense to combine this with time-of-day constraints, e.g., broadcast 
 
 An open question is the extent to which the player should be able to define ground infrastructure. The location of fixed ground stations and geographic area of individual receivers should be part of the contract, but it may make sense for the bands to be the player’s choice (with an incentive for reusing existing infrastructure, e.g., [Экран](https://en.wikipedia.org/wiki/Ekran) did direct-to-home TV on UHF so existing terrestrial TV antennas could be reused).
 
+Comments from DRVeyl:
+> 14:04] DRVeyl: Letting the player have choice over, if not definition of, the communication band sounds good IMO. As a content provider, you just demand data rate. As a service provider, you tend to provide the ground equipment to receive your stuff. There's nothing stopping K band SATCOM service, and the hardware for the RF front end equipment isn't large, certainly not compared to the dish.
+> [14:04] DRVeyl: You may or may not want to incentivize smaller ground user equipment.
+> [14:06] DRVeyl: (User more likely to buy a 0.6m dish for service than a 3m dish. Unless they really want the higher max data rate. Or you might incentivize running at lower transmission powers. (Nobody cares about 1W continuous, but get above 200W and you start having power bill effects!)
+
 A player-chosen band makes it possible to do, e.g., direct-to-home TV using non-stationary orbits (in S band, with 1 m fixed dishes pointing to the apogee, 5 satellites in молния orbit or 4 in supertundra will provide constant 24 h coverage), which may be interesting for customers and launch sites at higher latitudes.
 
 # Miscellaneous
@@ -242,3 +247,5 @@ A player-chosen band makes it possible to do, e.g., direct-to-home TV using non-
 ## Gravitational wave observatories (?)
 
 ## Satellite geodesy (?)
+
+Probably requires Principia to do right, could then have a direct effect by improving predictions. A rabbit hole for another day.
